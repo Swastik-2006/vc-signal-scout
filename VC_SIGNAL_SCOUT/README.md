@@ -1,6 +1,8 @@
 # VC Signal Scout
 
 ## Overview
+<img width="800" height="429" alt="image" src="https://github.com/user-attachments/assets/850c7e13-0e15-427c-bc71-72190770ec7d" />
+<img width="800" height="340" alt="image" src="https://github.com/user-attachments/assets/0d98e3ef-49e9-4fad-859d-d333c0ad0fe8" />
 
 This project is a lightweight signal collection tool designed to help venture funds identify high-signal startups using public web signals.
 
